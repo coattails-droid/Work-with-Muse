@@ -58,71 +58,6 @@
   },
   "trade_history": [
     {
-      "at": "2026-10-07T00:19:12.994437+00:00",
-      "prices": {
-        "bitcoin": 85584.8647092051,
-        "ethereum": 2699.4623827370165,
-        "ripple": 1.4989464839481428,
-        "bitcoin-cash": 311.7905516798112,
-        "kaspa": 0.043308450082318276,
-        "pyth-network": 0.07586569492865447,
-        "near": 5.0845506802419544,
-        "bittensor": 309.4934740822681,
-        "tao-bot": 0.07112806665401122
-      },
-      "balance": 0.0,
-      "total_contributed": 300.0,
-      "equity": 290.55,
-      "actions": [],
-      "signals": [
-        {
-          "symbol": "bitcoin",
-          "side": "hold",
-          "reason": "price $85,584.86 below MA but not among the two deepest below MA this period"
-        },
-        {
-          "symbol": "ethereum",
-          "side": "hold",
-          "reason": "price $2,699.46 below MA but not among the two deepest below MA this period"
-        },
-        {
-          "symbol": "ripple",
-          "side": "hold",
-          "reason": "price $1.50 below MA but not among the two deepest below MA this period"
-        },
-        {
-          "symbol": "bitcoin-cash",
-          "side": "hold",
-          "reason": "price $311.79 below MA but not among the two deepest below MA this period"
-        },
-        {
-          "symbol": "kaspa",
-          "side": "hold",
-          "reason": "price $0.04 below MA but already bought this period"
-        },
-        {
-          "symbol": "pyth-network",
-          "side": "hold",
-          "reason": "price $0.08 below MA but already bought this period"
-        },
-        {
-          "symbol": "near",
-          "side": "hold",
-          "reason": "price $5.08 above 100-week MA $2.65"
-        },
-        {
-          "symbol": "bittensor",
-          "side": "hold",
-          "reason": "price $309.49 below MA but not among the two deepest below MA this period"
-        },
-        {
-          "symbol": "tao-bot",
-          "side": "hold",
-          "reason": "price $0.07 - no 100-week MA yet (short history)"
-        }
-      ]
-    },
-    {
       "at": "2026-10-07T04:12:59.365334+00:00",
       "prices": {
         "bitcoin": 84109.62996808314,
@@ -13073,6 +13008,71 @@
           "symbol": "bittensor",
           "side": "hold",
           "reason": "price $184.94 below MA but not among the two deepest below MA this period"
+        },
+        {
+          "symbol": "tao-bot",
+          "side": "hold",
+          "reason": "price $0.03 - no 100-week MA yet (short history)"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-30T20:53:13.906688+00:00",
+      "prices": {
+        "bitcoin": 58257.333521614004,
+        "ethereum": 1630.3650346858003,
+        "ripple": 0.9292896761827643,
+        "bitcoin-cash": 209.27656379743794,
+        "kaspa": 0.025727642797986804,
+        "pyth-network": 0.04464795527897526,
+        "near": 2.9650405297892366,
+        "bittensor": 179.40435582352865,
+        "tao-bot": 0.0331809988771202
+      },
+      "balance": 0.0,
+      "total_contributed": 500.0,
+      "equity": 345.66,
+      "actions": [],
+      "signals": [
+        {
+          "symbol": "bitcoin",
+          "side": "hold",
+          "reason": "price $58,257.33 below MA but not among the two deepest below MA this period"
+        },
+        {
+          "symbol": "ethereum",
+          "side": "hold",
+          "reason": "price $1,630.37 below MA but not among the two deepest below MA this period"
+        },
+        {
+          "symbol": "ripple",
+          "side": "hold",
+          "reason": "price $0.93 below MA but not among the two deepest below MA this period"
+        },
+        {
+          "symbol": "bitcoin-cash",
+          "side": "hold",
+          "reason": "price $209.28 below MA but not among the two deepest below MA this period"
+        },
+        {
+          "symbol": "kaspa",
+          "side": "hold",
+          "reason": "price $0.03 below MA but already bought this period"
+        },
+        {
+          "symbol": "pyth-network",
+          "side": "hold",
+          "reason": "price $0.04 below MA but already bought this period"
+        },
+        {
+          "symbol": "near",
+          "side": "hold",
+          "reason": "price $2.97 above 100-week MA $2.49"
+        },
+        {
+          "symbol": "bittensor",
+          "side": "hold",
+          "reason": "price $179.40 below MA but not among the two deepest below MA this period"
         },
         {
           "symbol": "tao-bot",
