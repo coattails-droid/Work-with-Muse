@@ -13,6 +13,7 @@
   "Nanbeige/Nanbeige4.3-33B",
   "Qwen/Qwen-Image-2.1",
   "Qwen/Qwen-Image-2.1-Turbo",
+  "Qwen/Qwen4-35B-A3B",
   "RecursiveSI/flint",
   "Scantist/GLM-5.3-SLIM-GGUF",
   "TokenRhythm/NeoHorse-1-4B",
@@ -46,5 +47,6 @@
   "tencent/Hy-MT3-30B-A3B-GGUF",
   "thinkingmachines/Inkling-2-Mini",
   "unsloth/Inkling-2-Mini-GGUF",
+  "unsloth/Qwen4-35B-A3B-GGUF",
   "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic"
 ]
