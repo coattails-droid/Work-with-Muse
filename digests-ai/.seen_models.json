@@ -17,6 +17,7 @@
   "Qwen/Qwen-Image-2.1",
   "Qwen/Qwen-Image-2.1-Turbo",
   "Qwen/Qwen4-35B-A3B",
+  "Qwen/Qwen4-35B-A3B-FP8",
   "RecursiveSI/flint",
   "Scantist/GLM-5.3-SLIM-GGUF",
   "TokenRhythm/NeoHorse-1-4B",
