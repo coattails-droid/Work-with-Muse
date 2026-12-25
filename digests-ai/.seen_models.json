@@ -21,6 +21,7 @@
   "Nanbeige/Nanbeige4.3-33B",
   "Nanbeige/Nanbeige4.3-3B",
   "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
   "OpenUncensored/Qwen4-35B-A3B-Uncensored",
   "Qwen/Qwen-Image-2.1",
   "Qwen/Qwen-Image-2.1-Turbo",
@@ -73,6 +74,7 @@
   "tencent/Hy-MT3-30B-A3B-GGUF",
   "thinkingmachines/Inkling-2-Mini",
   "unsloth/Inkling-2-Mini-GGUF",
+  "unsloth/Muse-Glimmer-1.5-30B-GGUF",
   "unsloth/Qwen4-35B-A3B-GGUF",
   "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic"
 ]
