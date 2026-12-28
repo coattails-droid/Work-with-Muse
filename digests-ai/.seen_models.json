@@ -31,6 +31,7 @@
   "RecursiveSI/flint",
   "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
   "Scantist/GLM-5.3-SLIM-GGUF",
+  "TelegramMessenger/TinyASR",
   "TokenRhythm/NeoHorse-1-4B",
   "TokenRhythm/NeoHorse-1-9B",
   "XHToken/Spark-X2.6-4B",
